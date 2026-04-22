@@ -1,0 +1,14 @@
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.csproj.AssemblyReference.cache
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\MainWindow.g.cs
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\App.g.cs
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov_MarkupCompile.cache
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\bin\Debug\pr_4_Nizov.exe.config
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\bin\Debug\pr_4_Nizov.exe
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\bin\Debug\pr_4_Nizov.pdb
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\MainWindow.baml
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.g.resources
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.Properties.Resources.resources
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.csproj.GenerateResource.cache
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.csproj.CoreCompileInputs.cache
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.exe
+C:\Users\305-4\Desktop\Низов\pr_4_Nizov\obj\Debug\pr_4_Nizov.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33529.622
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr_4_Nizov", "pr_4_Nizov.csproj", "{015A4E9F-F965-4184-904F-D6E51B7582E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{015A4E9F-F965-4184-904F-D6E51B7582E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{015A4E9F-F965-4184-904F-D6E51B7582E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{015A4E9F-F965-4184-904F-D6E51B7582E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{015A4E9F-F965-4184-904F-D6E51B7582E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E88F0E9-6729-437D-BE02-48B22994AEAA}
+	EndGlobalSection
+EndGlobal
